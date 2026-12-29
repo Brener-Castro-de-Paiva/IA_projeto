@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Mágica - Inteligência Artificial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO / MENU -->
+     <header class="topo">
+        <nav>
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#-que-e">O que é IA</a></li>
+                <li><a href="#apicacoes">Aplicações</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+                <li><a href="#mural">Mural</a></li>
+            </ul>
+        </nav>
+     </header>
+
+     <!-- IMAGEM PARALLAX -->
+      <div class="parallax" id="inicio">
+        <h1>🤖 Inteligência Artificial</h1>
+        <p>O futuro já está sendo escrito em linhas de código</p>
+      </div>
+
+      <!-- CONTEÚDO PRINCIPAL -->
+       <main class="container">
+        <div class="caixa-principal">
+
+            <!-- ARTICLE: conteúdo independente -->
+             <article id="o-que-e">
+                <h2>O que é Inteligencia Artificial?</h2>
+                <p>
+                    A Inteligencia Artificial (IA) é um ramo da computação que busca criar sistemas capazes de realizar tarefas que, antesm exigiam initeligencia humana - como aprender, reconhecer padrões, entender linguagem e tomar decisoes.
+                </p>
+                <p>
+                    Hoje, a IA está presente em recomendações de filmes, assistentes virtuais, diagnósticos médicos e até na criação de textos e imagens.
+                </p>
+             </article>
+
+             <!-- SECTION: aplicaçoes -->
+              <section id="aplicacoes">
+                <h2>⚙️ Aplicações no Dia a Dia</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>🎧 Assistentes</h3>
+                        <p>Alexa, Siri e Google Assistant usam IA para enender comandos de voz.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🖼️ Visão Computacional</h3>
+                        <p>Reconhecimento facial e diagnóstico por imagens médicas.</p>
+                    </div>
+                    <div class="card">
+                        <h3>📝 Geração de Texto</h3>
+                        <p>Modelos de linguagem que escrevem, resumem e traduzem conteúdo.</p>
+                    </div>
+                </div>
+              </section>
+
+              <!-- SECTION: curiosidades + integração simples com supabese -->
+               <section id="curiosidades">
+                <h2>💡 Curiosidades</h2>
+                <p id="texto-curiosidade">Carregando Curiosidade...</p>
+                <button id="btn-curiosidade">Ver outra curiosidade</button>
+               </section>
+
+
+               <!-- SECTION: Mural de ideias (formulario para Supabase) -->
+                <section id="mural">
+                    <h2>📌 Mural de Ideias sobre IA</h2>
+                    <p>Compartilhe uma ideia ou aplicação de IA que você acha interessante:</p>
+
+                    <form id="form-ideia">
+                        <div class="campo">
+                            <label for="autor">Seu nome</label>
+                            <input type="text" id="autor" required placeholder="Ex: Ana">
+                        </div>
+
+                        <div class="campo">
+                            <label for="ideia">Sua ideia</label>
+                            <input type="text" id="ideia" required placeholder="Ex: IA para ajudar idosos">
+                        </div>
+                        <button type="submit" id="btn-enviar">Enviar ideia</button>
+                    </form>
+
+                    <p id="mensagem-mural"></p>
+
+                    <!-- Lista de ideias vindas do Supabase -->
+                     <ul id="lista-ideias" class="lista-ideias"></ul>
+                </section>
+
+                <!-- FOOTER DENTRO DA CAIXA -->
+                 <footer class="rodape">
+                    <p>Feito com 💻 para aprender Inteligencia Artificial - <span id="ano"></span></p>
+
+                 </footer>
+        </div>
+       </main>
+
+       <!-- CDN do supabese(antes do script.js) -->
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+        <script src="script.js"></script>    
+</body>
+</html>
